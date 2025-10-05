@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>معرفی من</title>
+</head>
+<body>
+  <nav>
+    <a href="index.html">خانه</a> |
+    <a href="gallery.html">گالری</a> |
+    <a href="research.html">تحقیق</a>
+  </nav>
+
+  <h1>سلام، من [نام شما]</h1>
+  <p>این صفحه معرفی کوتاه من است. من علاقه‌مند به یادگیری وب هستم و می‌خواهم صفحات جذاب HTML بسازم.</p>
+  <img src="images/" alt="تصویر معرفی">
+</body>
+</html>
